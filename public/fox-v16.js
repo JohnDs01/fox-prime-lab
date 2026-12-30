@@ -1,4 +1,4 @@
-const number="5521966816644";
+const number="5521966816464";
 const whatsapp=message=>"https://wa.me/"+number+"?text="+encodeURIComponent(message);
 document.querySelectorAll(".wa").forEach(a=>{a.href=whatsapp(a.dataset.message)});
 document.querySelectorAll(".service-book").forEach(a=>{
