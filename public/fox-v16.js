@@ -18,7 +18,7 @@ function showPhoto(index){
  const photo=photos[photoIndex].querySelector('img');
  full.src=photo.src;
  full.alt=photo.alt;
- zoom.querySelector('p').textContent=photo.dataset.art?photo.alt+" · Imagem ilustrativa":"Trabalho do Fox · "+photo.alt;
+ zoom.querySelector('p').textContent=photo.alt;
 }
 document.querySelectorAll('.shot').forEach(button=>button.addEventListener('click',()=>{
  photos=[...document.querySelectorAll('.pair:not([hidden]) .shot')];
